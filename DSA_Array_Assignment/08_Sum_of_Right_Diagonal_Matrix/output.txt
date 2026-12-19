@@ -1,0 +1,1 @@
+Right diagonal sum: 15

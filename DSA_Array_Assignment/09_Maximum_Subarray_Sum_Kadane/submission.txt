@@ -1,0 +1,6 @@
+DSA C Programming Assignment
+09 Maximum Subarray Sum Kadane
+Language: C (C11)
+Source file: program.c
+Sample input: input.txt
+Expected output: output.txt

@@ -1,0 +1,1 @@
+Insert an element at a 1-based position, then delete an element from a 1-based position in the updated array. Input: N, N elements, insert position and value, delete position.

@@ -1,0 +1,1 @@
+Write a C program to remove duplicate elements from an array while preserving the order of first occurrence. Constraints: 1 <= N <= 1000; -10^9 <= arr[i] <= 10^9.

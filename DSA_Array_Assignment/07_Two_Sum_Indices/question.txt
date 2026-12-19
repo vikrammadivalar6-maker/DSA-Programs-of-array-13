@@ -1,0 +1,1 @@
+Given an integer array and a target, print the indices of the two distinct elements whose sum equals the target. Exactly one solution exists. Indices are zero-based.

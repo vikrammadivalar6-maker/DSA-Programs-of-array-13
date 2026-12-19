@@ -1,0 +1,1 @@
+Find the second largest and second smallest DISTINCT values in an array. Constraints: 2 <= N <= 1000; at least two distinct values are guaranteed.

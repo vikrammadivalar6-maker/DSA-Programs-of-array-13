@@ -1,0 +1,1 @@
+Find the maximum sum of any contiguous window of exactly K elements. Print -1 if N < K. Constraints: 1 <= K <= N <= 100000; 0 <= arr[i] <= 10000.

@@ -1,0 +1,1 @@
+Find the majority element (appears more than N/2 times); print -1 if none exists. Use the Boyer-Moore voting algorithm and verify the candidate.

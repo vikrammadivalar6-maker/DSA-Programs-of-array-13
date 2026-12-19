@@ -1,0 +1,1 @@
+Sort the array in ascending order using optimized Bubble Sort. Constraints: 1 <= N <= 10000; -100000 <= arr[i] <= 100000.

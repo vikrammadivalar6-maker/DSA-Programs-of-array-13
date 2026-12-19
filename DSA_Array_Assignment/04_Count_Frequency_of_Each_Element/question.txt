@@ -1,0 +1,1 @@
+Count and display the frequency of each distinct array element in order of first appearance. Constraints: 1 <= N <= 1000.

@@ -1,0 +1,1 @@
+Find the maximum sum of a non-empty contiguous subarray (Kadane's algorithm). Constraints: 1 <= N <= 100000; -10000 <= arr[i] <= 10000.

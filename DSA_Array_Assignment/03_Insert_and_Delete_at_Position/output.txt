@@ -1,0 +1,1 @@
+Array after insertion and deletion: 10 20 25 40 50

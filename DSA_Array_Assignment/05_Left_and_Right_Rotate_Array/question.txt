@@ -1,0 +1,1 @@
+Perform both left and right rotations of an array by K positions. Input: N, array elements, K. Rotations are circular.
